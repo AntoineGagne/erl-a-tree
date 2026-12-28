@@ -12,5 +12,5 @@ crate-type = ["dylib"]
 
 [dependencies]
 a-tree = "0.6.1"
-mimalloc = "0.1.52"
+mimalloc = "3.7.3"
 rustler = "0.37"
